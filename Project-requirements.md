@@ -1,4 +1,4 @@
-If folow me, yuo must have,
+If folow me, you must have,
 
 Software:
 
